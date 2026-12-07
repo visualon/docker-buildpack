@@ -27,7 +27,7 @@ ExitOnNativeFailure
 install-tool dotnet 8.0.34
 
 # renovate: datasource=github-releases packageName=dotnet/docfx
-install-tool docfx v2.81.0
+install-tool docfx v2.82.0
 docfx --version
 ExitOnNativeFailure
 
