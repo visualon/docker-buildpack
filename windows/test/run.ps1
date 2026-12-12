@@ -9,7 +9,7 @@ $DebugPreference = 'Continue'
 install-tool sops v3.13.3
 
 # renovate: datasource=github-releases packageName=PowerShell/PowerShell
-install-tool powershell v7.6.11
+install-tool powershell v7.7.1
 pwsh --version
 ExitOnNativeFailure
 
