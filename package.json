@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@semantic-release/exec": "7.1.0",
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "@types/shelljs": "0.10.1",
     "commander": "15.1.0",
     "conventional-changelog-conventionalcommits": "9.3.1",
