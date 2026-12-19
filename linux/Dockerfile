@@ -1,4 +1,4 @@
-FROM ghcr.io/containerbase/base:14.70.10@sha256:cb13bd12a3185bf045e8b39218e1636ce9cb467f113fc5f57834b1257e6c1747
+FROM ghcr.io/containerbase/base:15.1.46@sha256:5cd2cf3aaf7b478fde912764cf202779596eb0129f17f1696bf6180f432aa065
 
 
 LABEL maintainer="Michael Kriese <michael.kriese@visualon.de>" \
