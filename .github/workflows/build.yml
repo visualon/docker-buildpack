@@ -157,7 +157,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: docker-config
-        uses: containerbase/internal-tools@f611d08a8bbc081fa4166edeceaf53d714b353c3 # v5.6.5
+        uses: containerbase/internal-tools@d1d1bd0cd2f8802fe5f9f17750e4294a92f36dbb # v5.6.7
         with:
           command: docker-config
 
