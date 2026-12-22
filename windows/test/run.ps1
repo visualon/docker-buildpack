@@ -19,7 +19,7 @@ java --version
 ExitOnNativeFailure
 
 # renovate: datasource=node
-install-tool node 22.23.5
+install-tool node 22.24.0
 node --version
 ExitOnNativeFailure
 
